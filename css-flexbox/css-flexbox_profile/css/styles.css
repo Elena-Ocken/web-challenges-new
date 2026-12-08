@@ -18,7 +18,10 @@ h2 {
   background: #fddcd2;
   color: #3f0097;
 }
-
+.profile {
+  display: flex;
+  flex-direction: column;
+}
 .profile__image {
   display: flex;
   object-fit: cover;
