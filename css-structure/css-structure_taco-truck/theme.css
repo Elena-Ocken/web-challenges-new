@@ -1,0 +1,13 @@
+:root {
+  --body-bg: #fddcd2;
+
+  --header-bg: rgb(30, 29, 29);
+  --header-text: #e79ddb;
+
+  --main-bg: ;
+  --main-text: black;
+  --main-title-bg: #e79ddb;
+
+  --card-bg: rgb(189, 238, 144);
+  --card-text: #201e1d;
+}
