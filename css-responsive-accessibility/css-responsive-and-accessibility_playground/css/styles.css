@@ -109,6 +109,10 @@ h1 {
   }
 }
 
+.box--five {
+  width: 100%;
+}
+
 .box--five img {
   width: 100%;
 }
