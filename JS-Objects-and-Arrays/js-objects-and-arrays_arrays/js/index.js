@@ -14,7 +14,6 @@ const nestedArray = ["example", [10], true];
 // Change the value of `firstNumber` to equal the first value in the `numbers` array using bracket notation.
 
 const numbers = [20, 10, 50];
-
 const firstNumber = numbers[0];
 
 // EXERCISE 4
