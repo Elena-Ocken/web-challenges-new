@@ -91,4 +91,12 @@ decreaseBy5.addEventListener("click", () => {
   let decreaseOperand1By5 = `${operand1 - 5}`;
   console.log(decreaseOperand1By5);
 });
+multiplyBy2.addEventListener("click", () => {
+  operand1 *= 2;
+  console.log(operand1);
+});
+divideBy2.addEventListener("click", () => {
+  operand1 /= 2;
+  console.log(operand1);
+});
 // --^-- write your code here --^--
